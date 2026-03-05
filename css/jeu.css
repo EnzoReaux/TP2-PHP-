@@ -1,0 +1,23 @@
+body{
+    background: antiquewhite;
+}
+
+h1{
+    text-align: center;
+    color: cornflowerblue;
+}
+
+h2{
+    text-align: center;
+    color: blueviolet;
+}
+
+h3{
+    text-align: center;
+    color: blueviolet;
+}
+
+button{
+   alignment-baseline: center;
+    color: darkred;
+}
